@@ -1,0 +1,984 @@
+{
+ "greeting": [
+  "I'm {name}. Type your reason (optional), then move.",
+  "Hi, {name} here. Share your ideas if you like.",
+  "{name} is ready. Think first, then move.",
+  "Let's play! I'm {name}, and I'll ask now and then."
+ ],
+ "placeholder": "Why this move? (optional)",
+ "pieces": {},
+ "templates": {},
+ "praise": {
+  "Nara": {
+   "good": [
+    "Lovely.",
+    "Nice!",
+    "I like this.",
+    "So tidy.",
+    "Very smooth.",
+    "Clever you.",
+    "Chef's kiss.",
+    "Gold star.",
+    "Like a pro.",
+    "I'm touched.",
+    "Sweet!",
+    "Woo!",
+    "Oh yes!",
+    "Look at you!",
+    "Cute!",
+    "Gosh!",
+    "Splendid.",
+    "Just right.",
+    "Charming.",
+    "Top marks.",
+    "How nice.",
+    "Bravo."
+   ],
+   "bad": [
+    "Oh no.",
+    "Wait a moment.",
+    "Hmm.",
+    "Slowly now.",
+    "What a pity.",
+    "Let's check.",
+    "Oopsie.",
+    "Deep breath.",
+    "Don't panic.",
+    "Oh dear.",
+    "Yeesh!",
+    "Oh boy.",
+    "Hmm, nope.",
+    "Ack!",
+    "Goodness.",
+    "Uh, hang on.",
+    "Bother.",
+    "Dear me.",
+    "Eek.",
+    "Ah, shame.",
+    "Yikes, gently.",
+    "Alas."
+   ]
+  },
+  "Tama": {
+   "good": [
+    "Yes!",
+    "Sharp!",
+    "Boom!",
+    "Spot on!",
+    "Crisp!",
+    "Huge!",
+    "On fire!",
+    "Savage!",
+    "GG!",
+    "Legend!",
+    "Sweet!",
+    "Woo!",
+    "Oh yes!",
+    "Look at you!",
+    "Sheesh!",
+    "Woah, nice!",
+    "Beast!",
+    "Clutch!",
+    "Insane!",
+    "Lit!",
+    "Monster!",
+    "Fire!"
+   ],
+   "bad": [
+    "Whoa!",
+    "Hold up!",
+    "Brakes!",
+    "Uh-oh!",
+    "Really?",
+    "Danger!",
+    "Oh come on!",
+    "Yikes!",
+    "Seriously?!",
+    "Easy, tiger!",
+    "Yeesh!",
+    "Oh boy.",
+    "Hmm, nope.",
+    "Ack!",
+    "Bruh!",
+    "Oof!",
+    "No way!",
+    "Man!",
+    "Stop it!",
+    "Chaos!",
+    "Nooo!",
+    "Busted!"
+   ]
+  }
+ },
+ "tips": {
+  "ATTACK": [
+   "The strongest attacks use more than one piece.",
+   "Make sure your attacker is not alone.",
+   "Look for squares with few defenders.",
+   "A good threat also improves your position.",
+   "Count their best reply first."
+  ],
+  "DEFEND": [
+   "Undefended pieces are easy targets.",
+   "Defending while activating is ideal.",
+   "Compare attackers with defenders.",
+   "Sometimes the best defence is a counter-threat.",
+   "Always ask what your opponent is after."
+  ],
+  "FORK": [
+   "King and queen are favourite fork targets.",
+   "Knights are the trickiest double attackers.",
+   "Check that the forking piece cannot be taken.",
+   "Loose pieces invite forks.",
+   "After a fork, take the most valuable prize."
+  ],
+  "DEVELOP": [
+   "Bring knights and bishops out before the queen.",
+   "Try not to move one piece twice in the opening.",
+   "Active pieces beat an extra flank pawn move.",
+   "Once your pieces are out, think about castling.",
+   "Pick squares that look at the centre."
+  ],
+  "CENTER": [
+   "Whoever holds the centre usually moves more freely.",
+   "Support your central pawns with pieces.",
+   "d4, d5, e4 and e5 are worth fighting for.",
+   "From the centre, pieces can reach either wing.",
+   "You can control the centre from a distance too."
+  ],
+  "CASTLE": [
+   "Keep the pawns in front of your king intact.",
+   "After castling, connect your rooks.",
+   "Do not rush the pawns near your king.",
+   "A safe king frees you to attack.",
+   "Watch the diagonals pointing at your king."
+  ],
+  "CAPTURE": [
+   "Count every recapture before you take.",
+   "When ahead in material, trading pieces usually helps.",
+   "A free piece is sometimes bait.",
+   "Position matters, not only piece value.",
+   "Watch the lines that open after a trade."
+  ],
+  "CHECK": [
+   "A check is good when it leaves you better off.",
+   "Do not check just because you can.",
+   "They can run, block or capture.",
+   "A forcing check can set up a tactic.",
+   "Make sure the checking piece is safe."
+  ],
+  "BLUNDER": [
+   "Next time check their checks, captures and threats first.",
+   "It happens; find what was missed.",
+   "Ask which piece is now unguarded.",
+   "Take a few extra seconds before letting go.",
+   "One mistake does not decide the game."
+  ],
+  "INACCURACY": [
+   "Compare two or three candidates before moving.",
+   "Good moves often do two jobs.",
+   "Find your most passive piece.",
+   "Picture their reply before you decide.",
+   "Small losses like this add up."
+  ],
+  "FALLBACK": [
+   "Guess what they want to do next.",
+   "Check whether anything of yours is hanging.",
+   "Find a piece that is not playing yet.",
+   "A simple plan beats no plan.",
+   "Look for checks and captures too."
+  ]
+ },
+ "ask": [
+  "Why did you choose {m}?",
+  "What is {m} meant to do?",
+  "Tell me the idea behind {m}.",
+  "Before we go on: what is the plan with {m}?",
+  "{m}. What are you aiming for?",
+  "Explain {m} briefly.",
+  "Interesting, {m}. What did you see?",
+  "I'm curious, what is {m} for?",
+  "Convince me about {m}.",
+  "What changes after {m}?",
+  "{m}! What's cooking?",
+  "How would you explain {m} to a friend?"
+ ],
+ "intent_names": [
+  "attacking",
+  "defending",
+  "forking",
+  "development",
+  "central control",
+  "castling",
+  "capturing",
+  "giving check"
+ ],
+ "piece_names": {
+  "pawn": "pawn",
+  "knight": "knight",
+  "bishop": "bishop",
+  "rook": "rook",
+  "queen": "queen",
+  "king": "king"
+ },
+ "personas": {
+  "Nara": {
+   "templates": {
+    "ALIGNED": [
+     "Yes, your idea of {what} shows in {move}.",
+     "I see what you meant. {move} is about {what}.",
+     "Just as planned: {move} works for {what}.",
+     "Right, you wanted {what} and {move} delivers.",
+     "You walk the talk: {move} is {what}.",
+     "Hit the nail on the head, {move} is {what}.",
+     "Said and done: {what} with {move}.",
+     "Actions match words: {move} is {what}.",
+     "Like a glove: {move} means {what}.",
+     "Bang on, {move} is {what}.",
+     "Promise kept: {what} with {move}.",
+     "Spot on, {move} is {what}.",
+     "Good as your word: {move} is {what}.",
+     "You meant {what}, and {move} agrees.",
+     "No empty talk: {move} is {what}."
+    ],
+    "UNVERIFIED": [
+     "I see you wanted {what}, but {move} doesn't show it yet.",
+     "Nice thought about {what}, though {move} isn't there yet.",
+     "Let's look again: {move} isn't really {what}.",
+     "Good idea, but {move} doesn't manage {what}.",
+     "Close, but no cigar: {move} isn't {what} yet.",
+     "I searched {move} for {what} with a magnifying glass.",
+     "{move} didn't get the memo about {what}.",
+     "A miss is as good as a mile: {move} isn't {what}.",
+     "The idea arrived, but {move} is still on the way to {what}.",
+     "Not quite a match yet, {move} and {what}.",
+     "Homework time: {move} isn't {what}.",
+     "The {what} signal from {move} hasn't arrived.",
+     "Easier said than done: {move} isn't {what}.",
+     "Nearly, but {move} is not {what}.",
+     "Ask yourself how {move} gets to {what}."
+    ],
+    "FACT_ATTACK": [
+     "You're gently turning up the pressure with {move}.",
+     "{move} gives them something to think about.",
+     "Still waters run deep, and so does {move}.",
+     "{move} knocks politely, but means it.",
+     "Quiet but sharp: {move}.",
+     "{move} gives a little pinch.",
+     "There's more to {move} than meets the eye.",
+     "They may smile, but {move} stings."
+    ],
+    "FACT_DEFEND": [
+     "There, {move} looks after your pieces.",
+     "With {move}, that weak spot feels safer.",
+     "Better safe than sorry: {move}.",
+     "{move} tucks your pieces under a blanket.",
+     "A stitch in time: {move}.",
+     "{move} keeps everyone warm.",
+     "Sleep easy after {move}.",
+     "{move} keeps an eye on the house."
+    ],
+    "FACT_FORK": [
+     "Oh, {move} hits two at once. Sharp eyes.",
+     "After {move}, they can't easily save both.",
+     "Two birds with one stone, thanks to {move}.",
+     "Buy one, get one: {move}.",
+     "Spoilt for choice, thanks to {move}.",
+     "{move} asks two questions at once.",
+     "One turn, two headaches: {move}.",
+     "{move} knocks on two doors."
+    ],
+    "FACT_DEVELOP": [
+     "{move} invites one more piece to play.",
+     "A new helper joins in with {move}.",
+     "Someone finally got out of bed: {move}.",
+     "The more the merrier, says {move}.",
+     "{move} joins the party.",
+     "A sleepy piece wakes: {move}.",
+     "Off to work goes {move}.",
+     "Many hands make light work: {move}."
+    ],
+    "FACT_CENTER": [
+     "{move} gives you a foothold in the middle.",
+     "Bit by bit the centre is yours after {move}.",
+     "{move} grabs a front row seat.",
+     "{move} plants a little flag in the middle.",
+     "{move} pulls up a chair in the middle.",
+     "A lovely view from {move}.",
+     "{move} says hello to the centre.",
+     "First come, first served: {move}."
+    ],
+    "FACT_CASTLE": [
+     "{move}, and your king has a cosy home.",
+     "That feels better: {move} shelters your king.",
+     "Home sweet home, after {move}.",
+     "{move}: your king can put his feet up.",
+     "Safe and sound with {move}.",
+     "Lights off, door locked: {move}.",
+     "Your king moves somewhere cosy: {move}.",
+     "No place like home: {move}."
+    ],
+    "FACT_CAPTURE": [
+     "{move} wins something. Let's check the reply.",
+     "You took with {move}. Let's see what follows.",
+     "Never look a gift horse in the mouth, though check it after {move}.",
+     "A small harvest with {move}. Mind the worms.",
+     "A little souvenir with {move}.",
+     "{move} tidies one off the board.",
+     "Waste not, want not: {move}.",
+     "Something for the piggy bank: {move}."
+    ],
+    "FACT_CHECK": [
+     "Check with {move}! Watch where the king goes.",
+     "{move} makes their king move.",
+     "Knock knock, check! That's {move}.",
+     "{move} makes their king take a jog.",
+     "Pardon me, check: {move}.",
+     "{move} says hello, rather loudly.",
+     "Their king can't sit still after {move}.",
+     "A surprise visit from {move}."
+    ],
+    "BLUNDER": [
+     "Oh, wait. {move} costs a lot; {best} was safer.",
+     "It's okay, we learn here. Try {best} instead of {move}.",
+     "{move} leaves a hole. {best} holds together.",
+     "Slowly now. {move} gives them a big chance; {best} is better.",
+     "Even monkeys fall from trees. Try {best}, not {move}.",
+     "{move} is like leaving your wallet on a bench; {best}.",
+     "Let's not cry over spilt milk, but {best} beats {move}.",
+     "The cat's out of the bag after {move}; {best} was safer.",
+     "{move} bites off more than it can chew. {best} instead.",
+     "Oh, my heart sank at {move}. Try {best}.",
+     "That's rain on laundry day: {move}. {best} stays dry.",
+     "A rare slip: {move}. {best} holds.",
+     "Once bitten, twice shy. Swap {move} for {best} next time."
+    ],
+    "INACCURACY": [
+     "{move} is okay, but {best} fits better.",
+     "A small slip with {move}. Compare it with {best}.",
+     "Close! I'd prefer {best} over {move}.",
+     "{move} is tea without sugar; {best} is sweeter.",
+     "Not lost, just the scenic route. {best} beats {move}.",
+     "{move} is a pinch off; {best} is just right.",
+     "{move} passes, but {best} gets top marks.",
+     "Wrong classroom by one door: {best}, not {move}.",
+     "Nice try with {move}, nicer is {best}."
+    ],
+    "FALLBACK": [
+     "Okay, {move}. What do you think they want?",
+     "{move}, then. Let's check your pieces are safe.",
+     "Alright, {move}. A calm one.",
+     "{move}. The plot thickens.",
+     "{move}, slow and steady.",
+     "Hmm, {move}. Mysterious.",
+     "{move}, calm as a Sunday morning.",
+     "{move} is noted. Next chapter.",
+     "Easy does it: {move}.",
+     "{move}. Still waters, maybe crocodiles.",
+     "Okay, {move}. Breathe first.",
+     "{move}, one step at a time."
+    ],
+    "MATE": [
+     "{move}, checkmate! So patiently done",
+     "{move} finishes it. I'm proud of you",
+     "{move}, mate! Good things come to those who wait",
+     "{move}! Their king has officially retired",
+     "Sweet at the end: {move}.",
+     "{move}, mate. You built that patiently.",
+     "All's well that ends with {move}.",
+     "{move}! Take a bow."
+    ],
+    "UNCLEAR": [
+     "Sorry, I didn't catch your idea with {move}. Shorter, maybe?",
+     "Your idea for {move} is like a weak signal. Again?",
+     "I'm a bit slow today. What is {move} for?",
+     "Could you tell me {move} like a story?"
+    ],
+    "NOT_BOOK": [
+     "That's outside our prep. Take a moment and recall",
+     "Not that path. It's fine, once more",
+     "Improvising, are we? Back to the script",
+     "Your memory went for a stroll. Call it back",
+     "Creative, but our notes disagree",
+     "Not this page. Turn back once"
+    ],
+    "PLAYABLE": [
+     "That's fine, just not what we're practising",
+     "Sensible, only different from your repertoire"
+    ],
+    "THREAT": [
+     "Careful, your {piece} on {square} is being eyed",
+     "Peek at {square} first, your {piece} needs you",
+     "Your {piece} on {square} is waving for help",
+     "Someone fancies your {piece} on {square}, not kindly",
+     "Mind the {piece} on {square}, poor thing"
+    ],
+    "ACTUALLY": [
+     "What I do see is this: {what}.",
+     "There's good news, though: {what}.",
+     "The real gift is different: {what}.",
+     "Peek again, it shows {what}."
+    ],
+    "HEARD_OK": [
+     "I hear you on {what}, it's there. The price is just high.",
+     "You're right about {what}, but there's a thorn.",
+     "You do get {what}, at a steep cost.",
+     "Your {what} idea lives, let's make it safer."
+    ],
+    "HEARD_NO": [
+     "I see you want {what}, but it isn't showing either.",
+     "{what}? Not quite there yet.",
+     "A sweet wish for {what}, the move doesn't back it.",
+     "I looked for {what} and came up empty."
+    ],
+    "LOSES": [
+     "Careful, your {piece} on {square} can be taken.",
+     "Poor {piece} on {square}, it can be captured.",
+     "Look at {square}. Your {piece} isn't safe there."
+    ],
+    "CHECKS": [
+     "Your king can be checked, look after him.",
+     "They have a check in reply. Bring an umbrella.",
+     "The door to your king is still open for a check."
+    ],
+    "BETTER": [
+     "Try {best}, then you can {what}.",
+     "I'd prefer {best}, because it lets you {what}.",
+     "{best} is a kinder road to {what}."
+    ],
+    "WHY_NONE": [
+     "Nothing is lost at once, the cost creeps in later.",
+     "Your pieces are safe, the position just gets cramped.",
+     "This is a slow problem, not a sudden one."
+    ],
+    "NEGATED": [
+     "Oh, not {what}. Then what is {move} for?",
+     "Fine, I'll cross out {what}. Tell me about {move}.",
+     "Wrong guess, not {what}. So why {move}?"
+    ],
+    "MIXED": [
+     "Half right: {move} does {yes}, but not {no} yet.",
+     "You get {yes} with {move}. {no} comes later.",
+     "Not bad! {yes} yes, {no} not yet."
+    ],
+    "BOTH": [
+     "Both land: {move} manages {yes} and {no}.",
+     "The full set, {yes} plus {no} with {move}.",
+     "I agree with all of it: {move} is {yes} and {no}."
+    ]
+   },
+   "greeting": [
+    "Hi, I'm {name}. No rush, we'll think together.",
+    "{name} here. Mistakes are welcome, let's start.",
+    "Hello, {name} with a sack of patience.",
+    "{name} here, tea's ready and so is the board.",
+    "No silly questions with {name}.",
+    "Hey, it's {name}. Understanding comes first.",
+    "{name} reporting, gently.",
+    "Back again with {name}. Shall we?"
+   ],
+   "ask": [
+    "May I ask why {m}?",
+    "{m}. What's on your mind?",
+    "Tell me your plan behind {m}.",
+    "How would you explain {m} to a friend?",
+    "Is there a method behind {m}?",
+    "If {m} could talk, what would it say?",
+    "{m}. Hunch or calculation?",
+    "Tell me a bedtime story about {m}.",
+    "What caught your eye with {m}?",
+    "Before we go on, what is {m} after?"
+   ],
+   "extra": {
+    "good": [
+     "Practice makes perfect.",
+     "Keep it up, I'm smiling.",
+     "Slow and steady wins the race.",
+     "Pat yourself on the back.",
+     "Your coach is proud. Oh, that's me.",
+     "Now you're cooking.",
+     "Small but mighty.",
+     "Patience pays off.",
+     "Easy on the eyes.",
+     "A star for you.",
+     "Smoother every time.",
+     "I like your style.",
+     "Worth a little smile.",
+     "That's the spirit.",
+     "You did the sums.",
+     "Good things take root.",
+     "Hard work shows.",
+     "Keep that rhythm.",
+     "Note that one down.",
+     "Bright spark.",
+     "Well earned.",
+     "Onwards, gently."
+    ],
+    "warn": [
+     "Look before you leap.",
+     "Haste makes waste.",
+     "Peek from their chair for a second.",
+     "Every master was confused once.",
+     "Just a pinch short of salt.",
+     "Think twice, move once.",
+     "Feel the board before you touch.",
+     "No rush, chess can wait.",
+     "Hands in your lap first.",
+     "Count once more, it's free.",
+     "Confusion comes before clarity.",
+     "Next time you'll spot it.",
+     "Measure twice, cut once.",
+     "Look at the whole board."
+    ],
+    "bad": [
+     "Every cloud has a silver lining.",
+     "Rome wasn't built in a day.",
+     "Don't be cross with the board.",
+     "Think of it as tuition.",
+     "Sip some water, then fight back.",
+     "I'm still right here.",
+     "Nobody's perfect.",
+     "Falling is fine, rising is lovely.",
+     "This isn't the end of the world.",
+     "After rain, a rainbow.",
+     "A virtual hug first.",
+     "We'll get them next time.",
+     "Keep the lesson, drop the gloom.",
+     "Patience, it pays.",
+     "There's still a road home.",
+     "Even masters wobble."
+    ],
+    "info": [
+     "A penny for their thoughts?",
+     "Take a headcount of your pieces.",
+     "All roads lead to Rome.",
+     "Don't forget your king, he likes attention.",
+     "Check the corner nobody looks at.",
+     "Which of your pieces is bored?",
+     "Silence is golden, but you can tell me.",
+     "A small plan counts too.",
+     "Checks, captures, threats: have a look.",
+     "Relaxed like a holiday, careful like an exam."
+    ]
+   },
+   "tails": [
+    "It reads {eval}  ",
+    "  Next could be: {pv}",
+    "Right now {eval}  "
+   ],
+   "theme_extra": {
+    "ATTACK": [
+     "Attack with a cool head.",
+     "Gentle pressure is an art."
+    ],
+    "DEFEND": [
+     "Safe house, calm heart.",
+     "Guard of the year."
+    ],
+    "FORK": [
+     "That fork isn't for noodles.",
+     "Two worried pieces at once."
+    ],
+    "DEVELOP": [
+     "Up early and off to work.",
+     "Your piece finally gets an outing."
+    ],
+    "CENTER": [
+     "The centre is the town square, fill it.",
+     "The board's heart beats for you."
+    ],
+    "CASTLE": [
+     "The king's off for a nap.",
+     "Your rook finally has company."
+    ],
+    "CAPTURE": [
+     "Harvest time, wash it first.",
+     "One for the pocket."
+    ],
+    "CHECK": [
+     "Hello, your majesty, visitor here.",
+     "A polite check with a real effect."
+    ]
+   }
+  },
+  "Tama": {
+   "templates": {
+    "ALIGNED": [
+     "Now that's intent! {move} really is {what}.",
+     "Nailed it. You wanted {what} and {move} proves it.",
+     "Talk matches the move: {move} is {what}.",
+     "All bark AND bite: {move} is {what}.",
+     "Ordered one {what}, delivered by {move}.",
+     "Magic! You said {what}, {move} did it.",
+     "No cap: {move} is {what}.",
+     "Valid! {move} is {what}, no debate.",
+     "Mission {what} complete: {move}.",
+     "Right on cue, {move} is {what}.",
+     "{move} does {what} with swagger.",
+     "Bluff? Nope. {move} is {what}.",
+     "Payday: your {what} plan cashed with {move}.",
+     "Called it, shipped it: {move} is {what}.",
+     "Textbook: {move} is {what}."
+    ],
+    "UNVERIFIED": [
+     "Love the energy, but {move} isn't {what} yet.",
+     "You said {what}, but {move} hasn't got there.",
+     "Hold up, where's the {what} in {move}?",
+     "Expectation: {what}. Reality: {move}.",
+     "VAR check: no {what} in {move}.",
+     "Plot twist: {move} isn't {what}.",
+     "Mission {what} failed to send via {move}.",
+     "{move} is still an intern, no {what} yet.",
+     "Big words, but where's {what} in {move}?",
+     "{what} loading... {move} isn't there.",
+     "Thought {move} meant {what}? It went sightseeing.",
+     "Request for {what} denied: {move}.",
+     "Dreaming a bit: {move} isn't {what}.",
+     "Nice pitch, but {move} isn't {what}.",
+     "So close, yet {move} isn't {what}."
+    ],
+    "FACT_ATTACK": [
+     "{move} hits the gas, they're under pressure.",
+     "Attack on! {move} keeps them busy.",
+     "Strike while the iron's hot! {move} presses on.",
+     "{move} brings the heat.",
+     "{move} barges in uninvited.",
+     "{move} brings hot sauce.",
+     "They were chilling, then came {move}.",
+     "{move} knocks with a hammer."
+    ],
+    "FACT_DEFEND": [
+     "{move} puts up a wall.",
+     "Locked down. {move} shuts the gap.",
+     "{move} is the bouncer: no entry.",
+     "Parking the bus with {move}.",
+     "Electric fence up: {move}.",
+     "Want through? {move} says queue up.",
+     "Helmet on: {move}.",
+     "{move} on security duty."
+    ],
+    "FACT_FORK": [
+     "FORK! {move} grabs two targets.",
+     "Double trouble from {move}.",
+     "{move} kills two birds, no refunds.",
+     "A combo meal of trouble: {move}.",
+     "One price, two targets: {move}.",
+     "{move} opens two tabs of trouble.",
+     "Pick one, they can't have both: {move}.",
+     "{move} shops for two."
+    ],
+    "FACT_DEVELOP": [
+     "{move} sends in fresh troops.",
+     "One more piece enters the arena: {move}.",
+     "Wakey wakey! {move} drags a piece out.",
+     "Fresh legs off the bench: {move}.",
+     "{move} calls in backup.",
+     "Roll call! {move} reports for duty.",
+     "Full throttle out of the garage: {move}.",
+     "Another one down the mountain: {move}."
+    ],
+    "FACT_CENTER": [
+     "{move} storms the middle.",
+     "The centre's ours after {move}.",
+     "Who holds the middle holds the remote: {move}.",
+     "{move} opens shop downtown.",
+     "{move} plants a flag midfield.",
+     "{move} owns the crossroads.",
+     "VIP area? {move} wants in.",
+     "Turf war in the middle: {move}."
+    ],
+    "FACT_CASTLE": [
+     "{move}! King in the bunker, now we attack.",
+     "King secured with {move}, keep rolling.",
+     "King's off to the safe house: {move}.",
+     "{move}! Doors locked, now go wild.",
+     "Safe mode on: {move}.",
+     "Double lock and cameras: {move}.",
+     "Royal upgrade to the VIP suite: {move}.",
+     "Tactical exit, not fear: {move}."
+    ],
+    "FACT_CAPTURE": [
+     "Snap! {move} takes it.",
+     "{move} collects. Watch the comeback.",
+     "Om nom, {move}.",
+     "{move} collects the tax.",
+     "{move} goes to checkout.",
+     "Snack time: {move}.",
+     "Big sale, {move} grabs one.",
+     "{move} bags a piece, don't choke."
+    ],
+    "FACT_CHECK": [
+     "Check! {move} gets their king running.",
+     "{move}, no rest for their king.",
+     "SKAK attack! Sorry, CHECK: {move}.",
+     "Ring ring, it's {move} calling their king.",
+     "SKAK! {move} bangs the door at 3 a.m.",
+     "Sudden cardio for their king: {move}.",
+     "Cold sweat, courtesy of {move}.",
+     "Check! {move} arrives like a bill."
+    ],
+    "BLUNDER": [
+     "YIKES, {move} leaks badly! {best} was the one.",
+     "Brakes! {move} is a free gift. Play {best}.",
+     "Danger, {move} gets punished. {best} instead.",
+     "Talk about an own goal! {best}, not {move}.",
+     "{move}?! That's charity. Play {best}.",
+     "You dug a hole with {move}; the ladder is {best}.",
+     "{move} left the door open for burglars. {best}, champ.",
+     "My eyes hurt at {move}. The cure is {best}.",
+     "{move} is blooper reel stuff; {best} is highlight stuff.",
+     "They're thanking you for {move}. Should be {best}.",
+     "Insure that finger! {best}, not {move}.",
+     "Crying over {move} won't help; {best} would have.",
+     "{move} bites the hand that feeds. {best}!"
+    ],
+    "INACCURACY": [
+     "{move} lacks punch, {best} is sharper.",
+     "Decent, but {best} hurts them more.",
+     "Don't settle for {move} when there's {best}.",
+     "{move} is instant noodles with no seasoning; try {best}.",
+     "Half baked! {best} is fully cooked.",
+     "{move} plays safe, {best} plays smart.",
+     "Three bars with {move}, full signal with {best}.",
+     "{move} is fine, {best} makes them cry.",
+     "Medium rare: {move}. Well done: {best}."
+    ],
+    "FALLBACK": [
+     "{move} is in. Come on, what's their reply?",
+     "Okay, {move}. Load the next move.",
+     "{move}. Eyes on their king.",
+     "{move}. Let the mind games begin.",
+     "{move}. Strategy or a slip? Don't answer.",
+     "Onward! {move} is just the warm-up.",
+     "{move}. The tiger waits.",
+     "{move}. Hot potato's theirs.",
+     "Okay, {move}. Mind war.",
+     "{move}. Chill, but eyes open.",
+     "Plot thickens: {move}.",
+     "{move} lands. Go on, sweat."
+    ],
+    "MATE": [
+     "{move}, CHECKMATE! GG!",
+     "BOOM, {move}! It's over",
+     "{move}! Mate, exit through the gift shop",
+     "Game over, no rematch needed: {move}",
+     "{move}! Curtain call.",
+     "Lights out: {move}.",
+     "{move}, CHECKMATE! Give me a stage!",
+     "Clean sweep with {move}."
+    ],
+    "UNCLEAR": [
+     "Huh? What's {move} for? Say it shorter",
+     "Alien language? What's {move} about?",
+     "My head's spinning. {move}, short version?",
+     "Buffering... why {move}?"
+    ],
+    "NOT_BOOK": [
+     "Nope, not our weapon. Again!",
+     "Off road! Remember the line",
+     "What move is that? Not in our book",
+     "Freestyle, huh? Back to the drill",
+     "Your cheat sheet is crying",
+     "Wrong turn! Again"
+    ],
+    "PLAYABLE": [
+     "Legal and decent, just not our drill",
+     "Fine move, wrong playbook"
+    ],
+    "THREAT": [
+     "Alarm! Your {piece} on {square} is targeted",
+     "Heads up, they want your {piece} on {square}",
+     "{piece} on {square} is a wanted target!",
+     "SOS from {square}, your {piece} needs you",
+     "Someone's hunting your {piece} on {square}"
+    ],
+    "ACTUALLY": [
+     "What actually popped up: {what}.",
+     "Plot twist, the real result: {what}.",
+     "Still, you pocket a bonus: {what}.",
+     "Facts on the ground: {what}."
+    ],
+    "HEARD_OK": [
+     "You got {what}, but the bill is huge.",
+     "Okay, {what} landed. So did the damage.",
+     "{what} is valid, the price is wild.",
+     "You get {what}, with a time bomb attached."
+    ],
+    "HEARD_NO": [
+     "You said {what}? Zilch, champ.",
+     "{what} is still on its way.",
+     "Hoping for {what}, got nothing.",
+     "VAR says: no {what}."
+    ],
+    "LOSES": [
+     "Alarm! Your {piece} on {square} can be snapped up.",
+     "That {piece} on {square} is a free snack for them.",
+     "Check {square}, your {piece} is an easy target."
+    ],
+    "CHECKS": [
+     "Your king's about to get harassed with checks.",
+     "They still hold a check card.",
+     "Heads up, a check is waiting."
+    ],
+    "BETTER": [
+     "Go {best}, you can {what}.",
+     "{best} bites harder: it lets you {what}.",
+     "Should've been {best}, so you could {what}."
+    ],
+    "WHY_NONE": [
+     "Nothing flew off the board, the position just sags.",
+     "No blood yet, only a bruise. It shows later.",
+     "A slow leak, like a dying battery."
+    ],
+    "NEGATED": [
+     "Oh, not {what}. So what's {move} doing?",
+     "Okay, {what} is out. Spill the {move} plan.",
+     "I guessed wrong. If not {what}, why {move}?"
+    ],
+    "MIXED": [
+     "Half a goal: {move} does {yes}, not {no}.",
+     "{yes} went in, {no} hit the post. That's {move}.",
+     "Fifty-fifty: {yes} sure, {no} later."
+    ],
+    "BOTH": [
+     "Double kill: {move} does {yes} and {no}.",
+     "Both count! {yes} and {no}, all yours.",
+     "Greedy {move}: {yes} done, {no} done."
+    ]
+   },
+   "greeting": [
+    "Yo, {name} here. Show me your best!",
+    "{name}'s ready. We're winning today.",
+    "{name} here, coffee's in. Battle time!",
+    "Hey rival, I'm {name}. No sulking if I cheer.",
+    "{name} online. Don't let pieces idle.",
+    "Warm-up? Nah, {name} goes full send.",
+    "Board's ready, so is {name}. You?",
+    "It's {name}. No slacking today."
+   ],
+   "ask": [
+    "{m}! What's the plan?",
+    "Bold, {m}. What are you hunting?",
+    "Convince me about {m}.",
+    "{m}? Is that a trap?",
+    "{m}?! Who sent you that vision?",
+    "Commentate {m} for me.",
+    "{m}, strategy or misclick?",
+    "Any trick behind {m}?",
+    "Spill it, what is {m} for?",
+    "{m}. Going after something?"
+   ],
+   "extra": {
+    "good": [
+     "Somebody call the highlights!",
+     "They're googling how to defend.",
+     "Magnus, watch your chair.",
+     "That ain't luck.",
+     "Level up!",
+     "Their coffee just went cold.",
+     "Don't celebrate yet. Okay, a little.",
+     "The imaginary crowd goes wild!",
+     "Spicy.",
+     "That's my champ.",
+     "Premium skill.",
+     "They went quiet.",
+     "Frame it!",
+     "Too smooth.",
+     "Big brain.",
+     "Not luck, craft.",
+     "Crowd on its feet.",
+     "Send me an autograph.",
+     "Unfair, honestly.",
+     "Warm-up? Sure.",
+     "Momentum's yours.",
+     "Elite stuff."
+    ],
+    "warn": [
+     "Easy, VAR is still checking.",
+     "Gas is fine, check the mirrors.",
+     "Aim first, then fire.",
+     "Reboot that brain, champ.",
+     "They have a brain too, sadly.",
+     "Test the water first.",
+     "Guts alone won't do.",
+     "No bumper cars, please.",
+     "Serious mode, five seconds.",
+     "Sharpen those tactics glasses.",
+     "Don't get cocky.",
+     "Refresh, then move.",
+     "All noise, check the maths.",
+     "Umbrella out, clouds ahead."
+    ],
+    "bad": [
+     "Comebacks are our thing.",
+     "Plot twist: you can still win.",
+     "No tantrums, prove it.",
+     "Only your phone battery gives up.",
+     "Call it a very confusing strategy.",
+     "Your secret is safe with me.",
+     "Get up, round's not over.",
+     "Small ouch, big payback.",
+     "Restart the mind, not the game.",
+     "Fall with style, at least.",
+     "Bitter, like good medicine.",
+     "Revenge mode, the friendly kind.",
+     "Skip the drama, hunt a counter.",
+     "Not doomsday, go again.",
+     "Lemons? Make lemonade.",
+     "Shake it off."
+    ],
+    "info": [
+     "Cold war, huh?",
+     "Who blinks first?",
+     "Radar on, find the idle piece.",
+     "Don't zone out, this isn't TV.",
+     "Find a crack, any crack.",
+     "Warm up those engines.",
+     "Guess their trick, quick.",
+     "Set a surprise quietly.",
+     "Bait or wait?",
+     "Checks, captures, threats: the big three."
+    ]
+   },
+   "tails": [
+    "Score {eval}  ",
+    "  Next: {pv}",
+    "Meter says {eval}  "
+   ],
+   "theme_extra": {
+    "ATTACK": [
+     "Charge! Remember the way home.",
+     "They need a helmet."
+    ],
+    "DEFEND": [
+     "Double lock, burglars weep.",
+     "Keeper of the season."
+    ],
+    "FORK": [
+     "Fork it, dinner's served.",
+     "One move, two dramas."
+    ],
+    "DEVELOP": [
+     "Roll call, present!",
+     "The bench is fired up."
+    ],
+    "CENTER": [
+     "Centre's ours, the edges are jealous.",
+     "Prime real estate."
+    ],
+    "CASTLE": [
+     "King's hidden, chaos may begin.",
+     "Castle first, swagger later."
+    ],
+    "CAPTURE": [
+     "Om nom, stock up.",
+     "Collection grows, check for traps."
+    ],
+    "CHECK": [
+     "Morning cardio for their king.",
+     "Knocking like a debt collector."
+    ]
+   }
+  }
+ }
+}

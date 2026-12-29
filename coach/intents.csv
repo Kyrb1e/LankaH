@@ -1,0 +1,81 @@
+text,intent
+mau menyerang raja,menyerang
+tekan menterinya,menyerang
+ancam kudanya,menyerang
+serang sayap raja,menyerang
+buat ancaman,menyerang
+attack the king,menyerang
+threaten his queen,menyerang
+put pressure on him,menyerang
+incar pion lemah,menyerang
+mau menekan lawan,menyerang
+melindungi pion,bertahan
+jaga kuda saya,bertahan
+bertahan dulu,bertahan
+amankan menteri,bertahan
+hindari ancaman,bertahan
+defend my pawn,bertahan
+protect the knight,bertahan
+move it to safety,bertahan
+selamatkan gajah,bertahan
+tutup serangan lawan,bertahan
+garpu kuda,garpu
+serang dua buah sekaligus,garpu
+fork,garpu
+mau garpu menteri dan benteng,garpu
+fork the king and rook,garpu
+double attack,garpu
+kena dua duanya,garpu
+serangan ganda,garpu
+kuda menyerang dua,garpu
+hit two pieces,garpu
+kembangkan kuda,kembangkan
+keluarkan gajah,kembangkan
+pengembangan perwira,kembangkan
+aktifkan buah,kembangkan
+develop my knight,kembangkan
+get the bishop out,kembangkan
+development,kembangkan
+keluarkan buah dulu,kembangkan
+siapkan perwira,kembangkan
+activate a piece,kembangkan
+kuasai pusat,pusat
+rebut tengah,pusat
+kontrol petak tengah,pusat
+dorong pion ke tengah,pusat
+control the center,pusat
+take the centre,pusat
+central control,pusat
+mengisi pusat papan,pusat
+perkuat pusat,pusat
+fight for d4 e4,pusat
+rokade,rokade
+amankan raja dengan rokade,rokade
+castle,rokade
+castle for king safety,rokade
+rokade pendek,rokade
+rokade panjang,rokade
+raja masuk sudut,rokade
+sembunyikan raja,rokade
+get my king safe,rokade
+hubungkan benteng,rokade
+makan pion,makan
+ambil kudanya,makan
+tukar gajah,makan
+makan gratis,makan
+capture the pawn,makan
+take the knight,makan
+win material,makan
+dapat materi,makan
+ambil buah lawan,makan
+trade pieces,makan
+skak raja,skak
+kasih skak,skak
+cek raja,skak
+skak dulu,skak
+check the king,skak
+give check,skak
+skak biar raja pindah,skak
+paksa raja bergerak,skak
+mau skak,skak
+check him,skak

@@ -1,0 +1,992 @@
+{
+ "greeting": [
+  "Saya {name}. Ketik alasanmu (opsional), lalu jalankan langkah.",
+  "Halo, {name} di sini. Ceritakan idemu kalau mau.",
+  "{name} siap menemani. Pikirkan dulu, baru jalan.",
+  "Ayo main! Aku {name}, sesekali aku akan bertanya."
+ ],
+ "placeholder": "Alasan langkah (opsional)",
+ "pieces": {
+  "K": "R",
+  "Q": "M",
+  "R": "B",
+  "B": "G",
+  "N": "K"
+ },
+ "templates": {},
+ "praise": {
+  "Nara": {
+   "good": [
+    "Bagus!",
+    "Cantik.",
+    "Aku suka ini.",
+    "Rapi, lho.",
+    "Nah, gitu.",
+    "Halus banget.",
+    "Pintar kamu.",
+    "Enak dilihat.",
+    "Cakep!",
+    "Adem lihatnya.",
+    "Juara.",
+    "Kayak pro.",
+    "Aku terharu.",
+    "Tepuk tangan kecil.",
+    "Pas di hati.",
+    "Wah, naik kelas.",
+    "Buset!",
+    "Cihuy!",
+    "Nah lho, bagus!",
+    "Wuih!",
+    "Asik!",
+    "Ini dia!"
+   ],
+   "bad": [
+    "Aduh.",
+    "Tunggu dulu, ya.",
+    "Hmm, sebentar.",
+    "Pelan-pelan.",
+    "Yah, sayang.",
+    "Coba lihat lagi.",
+    "Eh, hati-hati.",
+    "Kita cek bareng.",
+    "Waduh, sayang.",
+    "Sabar, ya.",
+    "Ups, kepleset.",
+    "Napas dulu.",
+    "Hmm, agak seram.",
+    "Eh, eh, eh.",
+    "Ya ampun.",
+    "Jangan panik.",
+    "Alamak!",
+    "Duh, Gusti!",
+    "Lah?",
+    "Ckck.",
+    "Walah!",
+    "Oalah."
+   ]
+  },
+  "Tama": {
+   "good": [
+    "Sip!",
+    "Tajam!",
+    "Gas!",
+    "Joss!",
+    "Mantul!",
+    "Kelas!",
+    "Nah, ini!",
+    "Ngeri!",
+    "Gokil!",
+    "Menyala!",
+    "Sadis!",
+    "Auto keren!",
+    "Cakep, bos!",
+    "Ngegas pol!",
+    "GG!",
+    "Edan!",
+    "Buset!",
+    "Cihuy!",
+    "Nah lho, bagus!",
+    "Wuih!",
+    "Asik!",
+    "Ini dia!"
+   ],
+   "bad": [
+    "Waduh!",
+    "Eits!",
+    "Rem dulu!",
+    "Lho?!",
+    "Gawat!",
+    "Kok gitu?",
+    "Bahaya!",
+    "Stop dulu!",
+    "Astaga!",
+    "Parah!",
+    "Hadeh!",
+    "Yaelah!",
+    "Tahan, bro!",
+    "Ampun!",
+    "Kacau!",
+    "Serius?!",
+    "Alamak!",
+    "Duh, Gusti!",
+    "Lah?",
+    "Ckck.",
+    "Walah!",
+    "Oalah."
+   ]
+  }
+ },
+ "tips": {
+  "ATTACK": [
+   "Serangan paling kuat melibatkan lebih dari satu buah.",
+   "Sebelum maju, pastikan penyerangmu tidak sendirian.",
+   "Cari titik yang penjaganya sedikit.",
+   "Ancaman yang bagus sekaligus memperbaiki posisimu.",
+   "Hitung dulu balasan terbaik lawan."
+  ],
+  "DEFEND": [
+   "Buah tanpa penjaga adalah sasaran empuk.",
+   "Bertahan sambil mengaktifkan buah itu ideal.",
+   "Bandingkan jumlah penyerang dan penjaga.",
+   "Kadang pertahanan terbaik adalah ancaman balik.",
+   "Tanyakan selalu: apa yang lawan incar?"
+  ],
+  "FORK": [
+   "Raja dan menteri lawan sering jadi sasaran garpu.",
+   "Kuda paling licik soal serangan ganda.",
+   "Pastikan buah yang menggarpu tidak bisa dimakan.",
+   "Buah yang tidak dijaga mengundang garpu.",
+   "Setelah garpu, pilih rampasan yang paling berharga."
+  ],
+  "DEVELOP": [
+   "Keluarkan kuda dan gajah sebelum menteri.",
+   "Usahakan tidak menggerakkan buah yang sama dua kali di pembukaan.",
+   "Perwira yang aktif lebih berguna daripada pion tambahan di sayap.",
+   "Setelah perwira keluar, pikirkan rokade.",
+   "Pilih petak yang membuat buahmu menatap pusat."
+  ],
+  "CENTER": [
+   "Siapa menguasai pusat, biasanya lebih leluasa bergerak.",
+   "Dukung pion pusatmu dengan buah lain.",
+   "Petak d4, d5, e4, dan e5 layak diperebutkan.",
+   "Dari pusat, buahmu bisa pindah ke sayap mana pun.",
+   "Pusat tidak harus diisi pion, bisa juga dikontrol dari jauh."
+  ],
+  "CASTLE": [
+   "Jaga pion di depan raja tetap utuh.",
+   "Sesudah rokade, hubungkan kedua bentengmu.",
+   "Jangan buru-buru mendorong pion di depan raja.",
+   "Raja aman membuatmu bebas menyerang.",
+   "Perhatikan diagonal yang mengarah ke rajamu."
+  ],
+  "CAPTURE": [
+   "Sebelum memakan, hitung semua balasannya.",
+   "Jika unggul materi, menukar perwira biasanya membantu.",
+   "Buah gratis kadang cuma umpan.",
+   "Nilai posisi juga penting, bukan hanya nilai buah.",
+   "Perhatikan garis yang terbuka sesudah pertukaran."
+  ],
+  "CHECK": [
+   "Skak bagus kalau posisimu jadi lebih baik sesudahnya.",
+   "Jangan memberi skak hanya karena bisa.",
+   "Lihat tiga cara lawan keluar: lari, tutup, atau makan.",
+   "Skak yang memaksa bisa membuka taktik lanjutan.",
+   "Pastikan buah pemberi skak tidak hilang cuma-cuma."
+  ],
+  "BLUNDER": [
+   "Lain kali cek dulu skak, makan, dan ancaman lawan.",
+   "Tidak apa-apa, cari apa yang terlewat.",
+   "Tanyakan: buah mana yang kini tak dijaga?",
+   "Luangkan beberapa detik ekstra sebelum melepas buah.",
+   "Satu kesalahan belum menentukan hasil, tetap fokus."
+  ],
+  "INACCURACY": [
+   "Bandingkan dua atau tiga kandidat sebelum jalan.",
+   "Langkah bagus sering punya dua tujuan.",
+   "Coba temukan buahmu yang paling pasif.",
+   "Pikirkan balasan lawan sebelum memutuskan.",
+   "Selisih kecil seperti ini bisa menumpuk."
+  ],
+  "FALLBACK": [
+   "Coba tebak apa rencana lawan berikutnya.",
+   "Periksa apakah ada buahmu yang tergantung.",
+   "Cari buah yang belum ikut bermain.",
+   "Punya rencana sederhana lebih baik daripada tanpa rencana.",
+   "Lihat juga kesempatan skak dan makan."
+  ]
+ },
+ "ask": [
+  "Kenapa kamu memilih {m}?",
+  "Apa tujuanmu dengan {m}?",
+  "Ceritakan idemu di balik {m}.",
+  "Sebelum lanjut: apa rencana {m}?",
+  "{m}. Apa yang kamu incar?",
+  "Jelaskan {m} dengan singkat.",
+  "Menarik, {m}. Apa yang kamu lihat?",
+  "Aku penasaran, {m} itu untuk apa?",
+  "Coba yakinkan aku soal {m}.",
+  "Apa yang berubah setelah {m}?",
+  "{m}! Ada rencana apa?",
+  "Kalau mengajari teman, bagaimana kamu menjelaskan {m}?"
+ ],
+ "intent_names": [
+  "menyerang",
+  "bertahan",
+  "garpu",
+  "mengembangkan perwira",
+  "menguasai pusat",
+  "rokade",
+  "memakan buah",
+  "memberi skak"
+ ],
+ "piece_names": {
+  "pawn": "pion",
+  "knight": "kuda",
+  "bishop": "gajah",
+  "rook": "benteng",
+  "queen": "menteri",
+  "king": "raja"
+ },
+ "personas": {
+  "Nara": {
+   "templates": {
+    "ALIGNED": [
+     "Iya, niatmu {what} kelihatan jelas di {move}.",
+     "Aku nangkep maksudmu. {move} memang {what}.",
+     "Sesuai rencanamu: {move} berhasil {what}.",
+     "Betul, kamu mau {what} dan {move} ngelakuin itu.",
+     "Kata dan perbuatanmu sejalan: {move} memang {what}.",
+     "Gayung bersambut, niat {what} nyampe di {move}.",
+     "Pas banget kayak tutup ketemu botol. {move} itu {what}.",
+     "Kamu bilang {what}, {move} bilang siap, laksanakan.",
+     "Nggak cuma wacana, {move} beneran {what}.",
+     "Tepat sasaran, niat {what}-mu hidup di {move}.",
+     "Aku suka orang yang menepati janji. {move} sukses {what}.",
+     "Masuk, Pak Eko! Eh, maksudku, {move} memang {what}.",
+     "Niat baik bertemu langkah baik: {move} itu {what}.",
+     "Lurus kayak penggaris, {move} memang {what}.",
+     "Janjimu {what}, lunas lewat {move}."
+    ],
+    "UNVERIFIED": [
+     "Aku ngerti kamu mau {what}, tapi di {move} belum kelihatan.",
+     "Hmm, niat {what}-nya bagus. Cuma {move} belum sampai ke situ.",
+     "Coba kita lihat lagi: {move} belum benar-benar {what}.",
+     "Idenya boleh, tapi {move} belum berhasil {what}.",
+     "Jauh panggang dari api, {move} belum {what}.",
+     "Niatnya sampai, langkahnya masih di jalan. Belum {what}.",
+     "Aku cari {what} di {move} sampai pakai kaca pembesar, belum ketemu.",
+     "{move} kayaknya belum dikasih tahu kalau tugasnya {what}.",
+     "Hampir, tapi hampir belum masuk hitungan. {move} belum {what}.",
+     "Tak ada gading yang tak retak. {move} belum berhasil {what}.",
+     "Malu bertanya sesat di jalan. Tanya dulu, gimana {move} bisa {what}?",
+     "PHP nih, katanya mau {what} tapi {move} belum.",
+     "Masih PR, ya: {move} belum {what}.",
+     "Belum jodoh, {move} dan {what}.",
+     "Sinyal {what} dari {move} belum masuk."
+    ],
+    "FACT_ATTACK": [
+     "Kamu mulai menekan lewat {move}, pelan tapi terasa.",
+     "{move} bikin lawan harus mikir dulu.",
+     "Diam-diam menghanyutkan, {move} ini nyimpen ancaman.",
+     "{move} kayak ketukan sopan di pintu lawan. Sopan, tapi bawa maksud.",
+     "Sedikit demi sedikit jadi bukit, tekananmu nambah lewat {move}.",
+     "Ada udang di balik batu di {move}, dan udangnya galak.",
+     "Lawan boleh senyum, tapi habis {move} senyumnya agak kaku.",
+     "{move} ini halus, tapi nyubit."
+    ],
+    "FACT_DEFEND": [
+     "Nah, {move} jagain buahmu. Tenang rasanya, kan?",
+     "Dengan {move}, yang tadi rawan sekarang lebih aman.",
+     "Sedia payung sebelum hujan, itu {move}.",
+     "{move} kayak selimut, buahmu jadi hangat dan aman.",
+     "Lebih baik mencegah daripada mengobati, pas banget {move}.",
+     "Kamu ronda dulu lewat {move}. Kampung aman.",
+     "{move} bilang: tenang, aku jagain.",
+     "Payung sudah dibuka lewat {move}."
+    ],
+    "FACT_FORK": [
+     "Wah, {move} nyerang dua sekaligus. Jeli kamu.",
+     "Lihat deh, habis {move} lawan bingung mau nyelamatin yang mana.",
+     "Sekali dayung dua pulau terlampaui lewat {move}.",
+     "Pucuk dicinta ulam pun tiba, dua sasaran buat {move}.",
+     "Lawan cuma punya satu giliran, {move} kasih dua masalah.",
+     "Kayak diskon beli satu dapat dua, {move} ini.",
+     "Dua burung, satu {move}. Burungnya jangan baper.",
+     "Dua pintu diketuk sekaligus sama {move}."
+    ],
+    "FACT_DEVELOP": [
+     "{move} ngajak satu perwira lagi ikut main.",
+     "Satu teman baru turun ke lapangan lewat {move}.",
+     "Tak kenal maka tak sayang, ayo kenalan sama petak baru lewat {move}.",
+     "{move} bangunin perwira yang masih rebahan.",
+     "Akhirnya ada yang berangkat kerja: {move}.",
+     "Pelan asal selamat, pasukanmu keluar lewat {move}.",
+     "Yang ini udah bosan di rumah, makanya {move}.",
+     "{move} bilang: aku ikut, ya."
+    ],
+    "FACT_CENTER": [
+     "{move} ngasih kamu pijakan di tengah.",
+     "Pelan-pelan pusatnya jadi punyamu lewat {move}.",
+     "Siapa cepat dia dapat, petak tengah kamu incar lewat {move}.",
+     "{move} itu kayak dapat kursi paling depan.",
+     "Tengah papan lagi rame, {move} ikut nimbrung.",
+     "Duduk di pusat, enak lihat ke mana-mana. Makasih, {move}.",
+     "{move} nanam bendera kecil di tengah.",
+     "Tengah papan disapa manis oleh {move}."
+    ],
+    "FACT_CASTLE": [
+     "{move}, rajamu udah punya rumah yang nyaman.",
+     "Lega ya, {move} bikin raja lebih terlindung.",
+     "Rumahku istanaku, raja masuk lewat {move}.",
+     "{move}. Rajamu akhirnya bisa rebahan.",
+     "Raja pindah kos, lebih aman habis {move}.",
+     "Pintu dikunci, lampu dimatiin. {move} bikin raja tenang.",
+     "Dengan {move}, raja dan benteng tukar kabar.",
+     "{move}, rajamu sekarang bisa tidur siang."
+    ],
+    "FACT_CAPTURE": [
+     "{move} dapat buah. Cek dulu balasannya, ya.",
+     "Kamu ambil lewat {move}. Kita lihat bareng lanjutannya.",
+     "Rezeki jangan ditolak, ya, {move}.",
+     "{move} panen kecil. Cek dulu ada ulatnya nggak.",
+     "Nyam. {move} ngambil satu, hitung balasannya dulu.",
+     "Sambil menyelam minum air, {move} sekalian nambah koleksi.",
+     "Lumayan buat tabungan, hasil {move}.",
+     "Dapat oleh-oleh lewat {move}."
+    ],
+    "FACT_CHECK": [
+     "Skak lewat {move}! Perhatiin rajanya lari ke mana.",
+     "{move} maksa raja lawan bergerak.",
+     "Tok tok, skak! {move} datang tanpa janji.",
+     "Raja lawan disuruh olahraga gara-gara {move}.",
+     "{move} bikin rajanya nggak bisa ngopi santai.",
+     "Skak! Semoga rajanya pakai sepatu lari.",
+     "{move} nyapa raja lawan, agak keras nyapanya.",
+     "Permisi, skak. Salam dari {move}."
+    ],
+    "BLUNDER": [
+     "Aduh, tunggu. {move} bikin kamu rugi besar, mending {best}.",
+     "Nggak apa-apa, ini bisa dipelajari. {move} terlalu mahal, coba lihat {best}.",
+     "Yah, {move} ada lubangnya. {best} jauh lebih aman.",
+     "Pelan dulu, ya. Habis {move} lawan dapat peluang besar; {best} lebih baik.",
+     "Sepandai-pandai tupai melompat, kepleset juga di {move}. Coba {best}.",
+     "Nasi hampir jadi bubur. {move} mahal banget, {best} penyelamatnya.",
+     "{move} ini senjata makan tuan. Lihat {best}.",
+     "Telurmu di ujung tanduk habis {move}. {best} lebih aman.",
+     "Aduh, {move} kayak naruh dompet di bangku taman. Mending {best}.",
+     "Lawan lagi bikin ucapan terima kasih buat {move}. Yang benar {best}.",
+     "Jarimu lebih cepat dari pikiranmu, ya? {best} lebih baik daripada {move}.",
+     "Aduh, {move} itu kayak hujan pas jemuran penuh. Coba {best}.",
+     "Hatiku ikut jatuh lihat {move}. {best} lebih aman."
+    ],
+    "INACCURACY": [
+     "{move} masih oke, tapi {best} lebih pas.",
+     "Sedikit kurang teliti di {move}. Coba bandingin sama {best}.",
+     "Hampir! Menurutku {best} lebih enak daripada {move}.",
+     "Boleh sih {move}, cuma ada {best} yang lebih rapi.",
+     "{move} itu kayak teh kurang gula. {best} lebih pas.",
+     "Nggak salah jalan, cuma muter. {best} lebih dekat daripada {move}.",
+     "Nilai {move} tujuh puluh lima, {best} seratus.",
+     "{move} lumayan, tapi {best} itu calon menantu idaman.",
+     "Sedikit meleset, ibarat salah masuk kelas sebelah. Coba {best}."
+    ],
+    "FALLBACK": [
+     "Oke, {move}. Sekarang kira-kira lawan mau apa?",
+     "{move} ya. Yuk cek dulu buahmu aman semua.",
+     "Baik, {move}. Kita lihat jawabannya bareng-bareng.",
+     "Hmm, {move}. Langkah yang kalem.",
+     "{move}. Air tenang, jangan dikira nggak ada buayanya.",
+     "Oke, {move}. Hati boleh panas, kepala tetap adem.",
+     "{move} dicatat. Lawan lagi garuk-garuk kepala, atau kita?",
+     "Hmm, {move}. Misterius kayak isi tas ibu-ibu.",
+     "{move}. Alon-alon asal kelakon.",
+     "Baik, {move}. Tarik napas dulu, buahmu nggak ke mana-mana, semoga.",
+     "{move}. Kalem, kayak pagi hari Minggu.",
+     "Oke, {move}. Bab berikutnya dimulai."
+    ],
+    "MATE": [
+     "{move}, skakmat! Kamu sabar banget nyusunnya",
+     "Selesai lewat {move}. Aku bangga, lho",
+     "{move}! Cantik sekali penutupnya",
+     "{move}, skakmat! Pelan tapi pasti, kayak cicilan lunas",
+     "Berakit-rakit ke hulu, bersenang-senang ke {move}. Skakmat!",
+     "{move}! Raja lawan resmi pensiun",
+     "Skakmat lewat {move}. Boleh senyum, jangan joget dulu. Eh, boleh deh",
+     "Manis di akhir: {move}"
+    ],
+    "UNCLEAR": [
+     "Maaf, aku belum nangkep maksudmu di {move}. Coba ceritain lebih singkat?",
+     "Hmm, {move} itu buat nyerang, bertahan, atau yang lain?",
+     "Alasanmu buat {move} kayak sinyal di gunung, putus-putus. Ulangi?",
+     "Aku lemot sebentar. {move} itu maksudnya apa, ya?"
+    ],
+    "NOT_BOOK": [
+     "Eh, itu di luar hafalan kita. Coba ingat pelan-pelan",
+     "Belum itu jalurnya. Nggak apa-apa, sekali lagi ya",
+     "Hampir! Repertoarmu punya langkah lain",
+     "Lho, kok improvisasi? Ini bukan panggung dangdut",
+     "Ingatanmu lagi jalan-jalan, ya? Panggil pulang, coba lagi",
+     "Kreatif sih, tapi contekannya bilang lain"
+    ],
+    "PLAYABLE": [
+     "Itu boleh kok, tapi bukan yang lagi kita latih",
+     "Masuk akal, cuma beda sama repertoarmu"
+    ],
+    "THREAT": [
+     "Eh, hati-hati, {piece} di {square} lagi diincar",
+     "Tengok {square} dulu, {piece} kamu terancam",
+     "Kasihan {piece} di {square}, jagain dulu yuk",
+     "{piece} kamu di {square} lagi melambai minta tolong",
+     "Ada yang naksir {piece} di {square}, dan niatnya nggak baik"
+    ],
+    "ACTUALLY": [
+     "Yang aku lihat justru ini: {what}.",
+     "Tapi ada kabar baik: {what}.",
+     "Ternyata bonusnya lain, yaitu {what}.",
+     "Coba intip, yang kelihatan malah {what}."
+    ],
+    "HEARD_OK": [
+     "Niat {what}-mu aku dengar, ada kok. Cuma harganya kemahalan.",
+     "Kamu benar soal {what}, tapi ada duri di baliknya.",
+     "{what} memang dapat, sayang ongkosnya besar.",
+     "Idemu {what} hidup, tinggal dibikin lebih aman."
+    ],
+    "HEARD_NO": [
+     "Aku paham maumu {what}, tapi belum kelihatan juga.",
+     "{what}, ya? Hmm, belum sampai ke sana.",
+     "Niat {what}-nya manis, langkahnya belum mendukung.",
+     "Aku sudah cari {what}-nya, belum ketemu."
+    ],
+    "LOSES": [
+     "Hati-hati, {piece} di {square} bisa diambil lawan.",
+     "Kasihan {piece} di {square}, dia bisa dimakan.",
+     "Coba lihat {square}. {piece}-mu belum aman di sana."
+    ],
+    "CHECKS": [
+     "Rajamu bisa kena skak, jaga dia, ya.",
+     "Lawan punya skak balasan. Siapkan payung.",
+     "Awas, pintu ke rajamu masih terbuka buat skak."
+    ],
+    "BETTER": [
+     "Coba {best}, kamu bisa {what}.",
+     "Aku lebih suka {best}, karena bisa {what}.",
+     "{best} itu jalan yang lebih ramah untuk {what}."
+    ],
+    "WHY_NONE": [
+     "Nggak ada yang langsung hilang, ruginya pelan-pelan terasa.",
+     "Buahmu aman, cuma posisinya jadi kurang nyaman.",
+     "Ini soal jangka panjang, bukan rugi seketika."
+    ],
+    "NEGATED": [
+     "Oh, bukan {what}. Terus {move} buat apa, dong?",
+     "Baik, {what} aku coret. Ceritain tujuan {move}.",
+     "Salah tebak, ya, bukan {what}. Jadi {move} itu kenapa?"
+    ],
+    "MIXED": [
+     "Separuh benar: {move} memang {yes}, tapi {no} belum.",
+     "{yes}-nya dapat lewat {move}. {no}-nya masih menyusul.",
+     "Lumayan! {yes} iya, {no} belum."
+    ],
+    "BOTH": [
+     "Dua-duanya kena: {move} bisa {yes} dan {no}.",
+     "Paket lengkap, {yes} plus {no} lewat {move}.",
+     "Aku setuju semua: {move} itu {yes}, sekaligus {no}."
+    ]
+   },
+   "greeting": [
+    "Hai, aku {name}. Santai aja, kita mikir bareng.",
+    "Halo! {name} di sini. Ceritain idemu kalau mau, ya.",
+    "Ketemu lagi sama {name}. Pelan-pelan, yang penting paham.",
+    "Aku {name}. Salah itu biasa, yuk mulai.",
+    "{name} hadir, bawa sabar satu karung.",
+    "Halo, aku {name}. Tehnya udah siap, papannya juga.",
+    "Sama {name}, nggak ada yang namanya pertanyaan bodoh.",
+    "{name} di sini. Malu bertanya sesat di papan."
+   ],
+   "ask": [
+    "Boleh tahu kenapa {m}?",
+    "{m}, ya. Apa yang lagi kamu pikirin?",
+    "Ceritain dong rencanamu di balik {m}.",
+    "Aku penasaran, {m} itu buat apa?",
+    "Sebelum lanjut, {m} ngincar apa?",
+    "Coba jelasin {m} kayak lagi ngajarin teman.",
+    "Ada udang di balik {m}?",
+    "{m}. Firasat atau hitungan, nih?",
+    "Dongengin aku soal {m}, dong.",
+    "Kalau {m} bisa ngomong, dia bilang apa?"
+   ],
+   "extra": {
+    "good": [
+     "Sedikit demi sedikit, lama-lama jadi jago.",
+     "Teruskan, aku nonton sambil senyum.",
+     "Alah bisa karena biasa, kan.",
+     "Kalau gini terus, aku bisa pensiun dini.",
+     "Simpan rasa percaya diri itu.",
+     "Gurumu pasti bangga. Oh, itu aku.",
+     "Ibarat masak, bumbunya mulai pas.",
+     "Jangan cepat puas, ya, tapi boleh senyum.",
+     "Rajin pangkal pandai, terbukti.",
+     "Aku catat di buku kebaikanmu.",
+     "Napasnya dijaga, ritmenya udah enak.",
+     "Kecil-kecil cabai rawit.",
+     "Ini baru namanya mikir dulu.",
+     "Boleh tepuk pundak sendiri.",
+     "Buah kesabaran memang manis.",
+     "Pelan, tapi nggak nyasar.",
+     "Aku jadi ikut semangat.",
+     "Pertahankan, jangan kasih kendor pelan-pelan.",
+     "Manisnya pas.",
+     "Satu bintang buatmu.",
+     "Makin luwes saja.",
+     "Aku suka caramu."
+    ],
+    "warn": [
+     "Pikir dulu pendapatan, sesal kemudian tak berguna.",
+     "Santai, semua master pernah bingung.",
+     "Coba hitung sekali lagi, gratis kok.",
+     "Jangan buru-buru, caturnya nggak ke mana-mana.",
+     "Ibarat masak, kurang garam dikit.",
+     "Gagal paham itu awal dari paham.",
+     "Tarik napas, lihat seluruh papan.",
+     "Tangan di pangkuan dulu, baru mikir.",
+     "Ukur baju di badan sendiri, ukur langkah dari balasan lawan.",
+     "Nggak apa-apa, yang penting penasaran.",
+     "Lihat dari kursi lawan sebentar.",
+     "Besok-besok pasti lebih jeli.",
+     "Cermati dulu, baru sentuh.",
+     "Teliti sebelum membeli, eh, melangkah."
+    ],
+    "bad": [
+     "Nggak ada gading yang tak retak.",
+     "Jatuh itu biasa, bangunnya yang keren.",
+     "Aku masih di sini, kok.",
+     "Anggap ini uang sekolah.",
+     "Kegagalan itu keberhasilan yang lagi macet di jalan.",
+     "Habis gelap terbitlah terang.",
+     "Sabar itu subur.",
+     "Yuk, cari hikmahnya bareng.",
+     "Jangan ngambek sama papannya.",
+     "Satu langkah jelek bukan kiamat.",
+     "Grandmaster juga pernah gini. Mungkin diam-diam.",
+     "Minum dulu, baru balas dendam.",
+     "Masih ada jalan menuju Roma.",
+     "Pelajaran mahal jangan dibuang.",
+     "Peluk virtual dulu.",
+     "Besok kita balas."
+    ],
+    "info": [
+     "Menurutmu lawan lagi mikirin apa?",
+     "Diam itu emas, tapi boleh cerita ke aku.",
+     "Banyak jalan menuju Roma, ini salah satunya.",
+     "Cek buahmu, absen satu-satu.",
+     "Kalau ragu, cari skak, makan, ancaman.",
+     "Santai kayak di pantai, teliti kayak di ujian.",
+     "Rencana kecil pun boleh.",
+     "Jangan lupa rajamu, dia suka manja.",
+     "Lihat sudut yang jarang dilirik.",
+     "Siapa buahmu yang paling bosan?"
+    ]
+   },
+   "tails": [
+    "Nilainya {eval}  ",
+    "  Lanjutannya: {pv}",
+    "Sekarang {eval}  ",
+    "  Kira-kira begini: {pv}"
+   ],
+   "theme_extra": {
+    "ATTACK": [
+     "Serang dengan kepala dingin.",
+     "Tekanan halus itu seni."
+    ],
+    "DEFEND": [
+     "Rumah aman, hati tenang.",
+     "Satpam terbaik tahun ini."
+    ],
+    "FORK": [
+     "Garpu ini bukan buat makan mi.",
+     "Dua buah galau sekaligus."
+    ],
+    "DEVELOP": [
+     "Bangun pagi, langsung kerja.",
+     "Perwiramu akhirnya piknik."
+    ],
+    "CENTER": [
+     "Tengah itu alun-alun, ramaikan.",
+     "Jantung papan berdetak buatmu."
+    ],
+    "CASTLE": [
+     "Raja pamit, mau rebahan.",
+     "Bentengmu akhirnya punya teman ngobrol."
+    ],
+    "CAPTURE": [
+     "Panen, tapi cuci dulu.",
+     "Satu masuk kantong."
+    ],
+    "CHECK": [
+     "Halo, Raja, ada tamu.",
+     "Skaknya sopan, efeknya lumayan."
+    ]
+   }
+  },
+  "Tama": {
+   "templates": {
+    "ALIGNED": [
+     "Ini baru niat! {move} beneran {what}.",
+     "Kena! Mau {what}, dan {move} buktiin.",
+     "Omongan sama langkah cocok, {move} sukses {what}.",
+     "Mantap, {move} {what} persis kayak yang kamu bilang.",
+     "No omdo! {move} sah {what}.",
+     "Kayak sulap: bilang {what}, jadi {what} lewat {move}.",
+     "{move} itu {what} level dewa. Oke, level kecamatan.",
+     "Rencana {what} cair lewat {move}, kayak gajian.",
+     "Call! {move} memang {what}, nggak pakai bluffing.",
+     "Gercep, {move} langsung {what}.",
+     "Sesuai pesanan: satu {what}, diantar {move}.",
+     "Di atas angin nih, {move} sukses {what}.",
+     "Valid! {move} itu {what}, no debat.",
+     "{move} {what} dengan gaya, sekalian pamer.",
+     "Misi {what}: beres lewat {move}."
+    ],
+    "UNVERIFIED": [
+     "Semangatnya dapet, tapi {move} belum {what}, bro.",
+     "Bilangnya mau {what}, {move}-nya belum ke sana.",
+     "Eits, mana {what}-nya? Di {move} belum muncul.",
+     "Hampir keren. Sayang, {move} belum bisa {what}.",
+     "Ekspektasi {what}, realita {move}. Belum nyambung.",
+     "Tong kosong nyaring bunyinya: {what}-nya mana di {move}?",
+     "{move} belum {what}, masih loading.",
+     "Jauh panggang dari api, bro. {move} belum {what}.",
+     "Aku udah cek pakai VAR, {move} nggak {what}.",
+     "Kirain mau {what}, ternyata {move} cuma jalan-jalan.",
+     "Niat {what} ditolak, {move} belum memenuhi syarat.",
+     "Plot twist: {move} sama sekali belum {what}.",
+     "Misi {what} gagal terkirim lewat {move}.",
+     "{move} masih magang, belum bisa {what}.",
+     "Halu dikit: {move} belum {what}."
+    ],
+    "FACT_ATTACK": [
+     "{move} langsung ngegas, lawan kena tekanan.",
+     "Serangan dibuka! {move} bikin mereka sibuk.",
+     "{move} nyelonong masuk, lawan belum siap-siap.",
+     "Mumpung besinya panas, tempa! {move} nekan terus.",
+     "{move} ini sambal level lima, pedes buat mereka.",
+     "Lawan lagi adem, {move} datang bawa kompor.",
+     "{move} bilang: permisi, mau bikin onar.",
+     "{move} ngetok pintu pakai palu."
+    ],
+    "FACT_DEFEND": [
+     "{move} pasang tembok, coba aja tembus.",
+     "Aman, bos. {move} nutup celahnya.",
+     "{move} jadi satpam, tamu dilarang masuk.",
+     "Tembok Cina versi hemat: {move}.",
+     "Parkir bus dulu lewat {move}, bro.",
+     "Mau nembus? {move} bilang antre.",
+     "Sedia helm sebelum jatuh, {move}.",
+     "Pagar listrik terpasang: {move}."
+    ],
+    "FACT_FORK": [
+     "GARPU! {move} kena dua sekaligus.",
+     "Double kill nih, {move} ngincar dua target.",
+     "Sekali tepuk dua lalat pakai {move}!",
+     "Paket kombo dari {move}, dua sasaran satu harga.",
+     "Mereka pilih yang mana? {move} nggak kasih refund.",
+     "{move} buka dua tab masalah buat lawan.",
+     "Buah simalakama! {move} bikin mereka serba salah.",
+     "{move} borong dua target."
+    ],
+    "FACT_DEVELOP": [
+     "{move} nurunin pasukan baru.",
+     "Satu perwira lagi masuk arena lewat {move}.",
+     "Bangun, woi! {move} nyeret satu perwira ke lapangan.",
+     "Pemain cadangan masuk lewat {move}.",
+     "{move}, mobilisasi! Yang rebahan kena absen.",
+     "Makin rame makin seru, {move} nambah personel.",
+     "Gaspol dari garasi pakai {move}.",
+     "Satu lagi turun gunung: {move}."
+    ],
+    "FACT_CENTER": [
+     "{move} rebut tengah, wilayah kita nih.",
+     "Pusat diserbu pakai {move}.",
+     "Tengah papan itu tanah sengketa, {move} pasang patok.",
+     "{move} nguasain perempatan.",
+     "Siapa pegang tengah, pegang remot. {move}!",
+     "Area VIP diincar {move}.",
+     "{move} buka lapak di pusat kota.",
+     "{move} ngibarin bendera di tengah."
+    ],
+    "FACT_CASTLE": [
+     "{move}! Raja masuk bunker, sekarang bebas nyerang.",
+     "Raja diamankan lewat {move}, gas lanjut.",
+     "Raja ngacir ke pojok pakai {move}. Strategis, bukan takut.",
+     "{move}! Mode aman aktif, sekarang barbar.",
+     "Raja udah masuk safe house lewat {move}.",
+     "Kunci dobel, CCTV nyala: {move}.",
+     "{move}, benteng ikut nongkrong.",
+     "Raja upgrade ke kamar VIP: {move}."
+    ],
+    "FACT_CAPTURE": [
+     "Sikat! {move} dapat buah.",
+     "{move} ngambil jatah. Waspada balasannya.",
+     "Hap! {move} makan, nggak pakai sendok.",
+     "{move} narik pajak.",
+     "Diskon besar, {move} langsung checkout. Cek balasannya.",
+     "Rezeki anak saleh: {move}.",
+     "{move} nyomot satu. Jangan keselek.",
+     "{move} jajan satu buah."
+    ],
+    "FACT_CHECK": [
+     "Skak! {move} bikin raja lawan lari-lari.",
+     "{move}, raja mereka nggak bisa santai.",
+     "SKAK! {move} gedor pintu jam tiga pagi.",
+     "Raja mereka joging dadakan gara-gara {move}.",
+     "{move} bikin mereka keringat dingin.",
+     "Ring ring, skak! Panggilan dari {move}.",
+     "{move}! Raja lawan kena mental.",
+     "Skak! {move} datang kayak tagihan."
+    ],
+    "BLUNDER": [
+     "WADUH, {move} itu bocor parah! Harusnya {best}.",
+     "Rem! {move} ngasih hadiah gratis. {best} jawabannya.",
+     "Gawat, {move} bisa dihukum. Mending {best}.",
+     "Nah lho, {move} kebablasan. {best} jauh lebih joss.",
+     "Senjata makan tuan! {move} balik nyerang kamu. {best} dong.",
+     "{move}?! Itu sedekah, bro. Harusnya {best}.",
+     "Nasi jadi bubur kalau dibiarin. {best} jauh lebih waras dari {move}.",
+     "Gali lubang sendiri pakai {move}. Tangganya: {best}.",
+     "{move} ini konten blunder. {best} konten juara.",
+     "Lawan auto sujud syukur lihat {move}. Mainnya {best}.",
+     "Jarimu minta diasuransikan. {best}, bukan {move}.",
+     "{move} barusan buka pintu buat maling. {best}, bro.",
+     "Sakit mata lihat {move}. Obatnya {best}."
+    ],
+    "INACCURACY": [
+     "{move} kurang nendang, {best} lebih tajam.",
+     "Lumayan, tapi {best} bikin lawan lebih pusing.",
+     "Jangan puas sama {move}, ada {best}.",
+     "{move}? Bisa lebih galak pakai {best}.",
+     "{move} itu mie instan tanpa bumbu. {best} lebih gurih.",
+     "Setengah matang nih {move}, {best} matang sempurna.",
+     "{move} main aman, {best} main pintar.",
+     "Sinyal tiga bar. Mau full? {best}.",
+     "{move} oke, tapi {best} bikin mereka nangis."
+    ],
+    "FALLBACK": [
+     "{move} jalan. Ayo, apa balasan mereka?",
+     "Oke, {move}. Siapin jurus berikutnya.",
+     "{move}, santai dulu sebelum meledak.",
+     "Sip, {move}. Mata tetap ke raja lawan.",
+     "{move}. Diam dulu, macan lagi ngintai.",
+     "Oke, {move}. Perang urat saraf dimulai.",
+     "{move} masuk. Lawan, silakan pusing.",
+     "Hmm, {move}. Ini strategi atau iseng? Jangan dijawab.",
+     "{move}. Santuy, tapi mata melek.",
+     "Lanjut! {move} cuma pemanasan.",
+     "{move}. Plotnya makin tebal.",
+     "Oke, {move}. Bola panas di mereka."
+    ],
+    "MATE": [
+     "{move}, SKAKMAT! GG!",
+     "Tamat! {move} nggak ada obatnya",
+     "BOOM, {move}! Raja mereka habis",
+     "{move}! Skakmat, silakan pulang lewat pintu belakang",
+     "Tamat riwayat! {move} kirim raja mereka liburan selamanya",
+     "{move}, SKAKMAT! Kasih panggung!",
+     "Game over, {move} nggak pakai remedial",
+     "Sapu bersih lewat {move}!"
+    ],
+    "UNCLEAR": [
+     "Hah, maksudnya gimana? {move} buat apa nih?",
+     "Aku nge-lag. Jelasin {move} lebih singkat dong",
+     "Bahasa alien? {move} maksudnya apa, bro?",
+     "Kepalaku muter. {move} buat apa, versi singkat?"
+    ],
+    "NOT_BOOK": [
+     "Eits, bukan itu jurus kita. Ulang!",
+     "Keluar jalur, bro. Coba lagi",
+     "Salah belok! Ingat hafalannya",
+     "Jurus apaan tuh? Nggak ada di kitab kita",
+     "Sok freestyle! Balik ke hafalan",
+     "Contekannya nangis. Coba lagi!"
+    ],
+    "PLAYABLE": [
+     "Legal dan lumayan, tapi bukan jurus latihan kita",
+     "Boleh juga, cuma nggak ada di repertoar"
+    ],
+    "THREAT": [
+     "Awas! {piece} di {square} dibidik!",
+     "Alarm! {square} diserang, selamatkan {piece}",
+     "Woi, {piece} kamu di {square} mau disikat",
+     "{piece} di {square} lagi jadi target buronan!",
+     "SOS dari {square}! {piece} kamu mau diculik"
+    ],
+    "ACTUALLY": [
+     "Yang nongol malah ini: {what}.",
+     "Plot twist, hasil aslinya: {what}.",
+     "Tapi lumayan, dapet bonus {what}.",
+     "Faktanya di lapangan: {what}."
+    ],
+    "HEARD_OK": [
+     "{what}-nya sih dapet, tapi tagihannya gede.",
+     "Oke, {what} kena. Masalahnya, kamu juga kena.",
+     "Niat {what} valid, harganya nggak ngotak.",
+     "Dapet {what}, tapi ada bom waktunya."
+    ],
+    "HEARD_NO": [
+     "Katanya {what}? Nihil, bro.",
+     "{what}-nya masih otw, belum nyampe.",
+     "Ngarep {what}, zonk juga.",
+     "VAR bilang: {what} tidak sah."
+    ],
+    "LOSES": [
+     "Alarm! {piece} di {square} bisa disikat.",
+     "{piece} di {square} itu gorengan gratis buat lawan.",
+     "Cek {square}, {piece}-mu jadi sasaran empuk."
+    ],
+    "CHECKS": [
+     "Rajamu siap-siap diteror skak.",
+     "Lawan masih pegang kartu skak.",
+     "Awas, skak balasan nungguin."
+    ],
+    "BETTER": [
+     "Gas {best}, bisa {what}.",
+     "{best} jauh lebih galak: bisa {what}.",
+     "Harusnya {best}, sekalian {what}."
+    ],
+    "WHY_NONE": [
+     "Nggak ada buah melayang, tapi posisi jadi loyo.",
+     "Belum berdarah, cuma memar. Efeknya nyusul.",
+     "Ruginya gaya lambat, kayak baterai bocor."
+    ],
+    "NEGATED": [
+     "Oh, bukan {what}. Lah terus {move} ngapain?",
+     "Oke, {what} dicoret. Bongkar rencana {move}.",
+     "Salah nebak gue. Kalau bukan {what}, {move} buat apa?"
+    ],
+    "MIXED": [
+     "Setengah gol: {move} sukses {yes}, {no} belum.",
+     "{yes} masuk, {no} mental tiang. Itu {move}-mu.",
+     "Fifty-fifty: {yes} iya, {no} nanti dulu."
+    ],
+    "BOTH": [
+     "Double kill: {move} bisa {yes} sama {no}.",
+     "Sah dua-duanya! {yes} dan {no}, borong.",
+     "{move} rakus juga: {yes} dapet, {no} dapet."
+    ]
+   },
+   "greeting": [
+    "Yo, {name} di sini. Tunjukin langkah terbaikmu!",
+    "{name} siap! Hari ini kita menang, ya.",
+    "Gas! Aku {name}, jangan kasih kendor.",
+    "Papan udah siap. {name} juga. Kamu?",
+    "{name} datang, kopi udah diminum. Siap tempur!",
+    "Halo, rival! Aku {name}. Jangan baper kalau kusorakin.",
+    "{name} online. Buah catur jangan disuruh nganggur.",
+    "Pemanasan dulu? Ah, {name} langsung gas."
+   ],
+   "ask": [
+    "{m}! Apa rencananya?",
+    "Berani juga {m}. Ngincar apa?",
+    "Spill dong, {m} buat apa?",
+    "Coba yakinin aku soal {m}.",
+    "{m}? Ada jebakan, ya?",
+    "Habis {m}, mau ngapain?",
+    "{m}?! Dapat wangsit dari mana?",
+    "{m}. Jelasin kayak komentator bola.",
+    "Ada udang di balik {m} nggak?",
+    "{m}, strategi atau kepencet?"
+   ],
+   "extra": {
+    "good": [
+     "Lawan boleh minta time out.",
+     "Ini highlight, rekam!",
+     "Kalau gini terus, mereka resign lewat pos.",
+     "Magnus, hati-hati, kursimu goyang.",
+     "Masih pemanasan katanya.",
+     "Sekali merengkuh dayung, lawan keliyengan.",
+     "Di atas langit masih ada langit, tapi kamu lagi naik.",
+     "Jangan selebrasi dulu. Ya udah, dikit.",
+     "Auto masuk story.",
+     "Lawan lagi googling cara bertahan.",
+     "Gaspol, rem blong dimaklumi. Canda, tetap cek!",
+     "Ini mah bukan hoki.",
+     "Penonton bayangan bersorak!",
+     "Mental juara, bos.",
+     "Pelan-pelan, Pak Sopir. Eh, jangan!",
+     "Kopi mereka langsung dingin.",
+     "Level up!",
+     "Aku minta tanda tangan nanti.",
+     "Ngeri-ngeri sedap.",
+     "Ini baru jagoanku.",
+     "Skill mahal keluar.",
+     "Lawan auto diam."
+    ],
+    "warn": [
+     "Jangan kepedean, VAR masih jalan.",
+     "Gas boleh, spion dilihat.",
+     "Otaknya di-refresh dulu, bro.",
+     "Buffering sebentar itu wajar.",
+     "Semangat 45, hitungannya juga 45, dong.",
+     "Ingat, tong kosong nyaring bunyinya.",
+     "Jangan asal tabrak, ini bukan bom-bom car.",
+     "Coba mode serius lima detik.",
+     "Lawan juga punya otak, sayangnya.",
+     "Pasang kacamata taktik dulu.",
+     "Sedia payung, langit lagi mendung.",
+     "Bidik dulu, baru tembak.",
+     "Cek ombak dulu.",
+     "Jangan modal nekat."
+    ],
+    "bad": [
+     "Santai, comeback itu keahlian kita.",
+     "Anggap aja strategi bikin mereka bingung.",
+     "Keledai pun nggak jatuh dua kali, apalagi kamu.",
+     "Restart mental, jangan restart game.",
+     "Belum kiamat, gas lagi!",
+     "Kalau jatuh, jatuhnya harus estetik.",
+     "Plot twist: kamu masih bisa menang.",
+     "Jangan tantrum, buktikan.",
+     "Dendam positif, aktifkan!",
+     "Nasi jadi bubur? Kasih ayam, enakin.",
+     "Pahit, tapi jamu juga pahit.",
+     "Yang nyerah cuma baterai HP.",
+     "Skip drama, cari serangan balik.",
+     "Aib ini aman, aku nggak bilang siapa-siapa.",
+     "Bangun, ronde belum kelar.",
+     "Sakit dikit, balas banyak."
+    ],
+    "info": [
+     "Perang dingin nih ceritanya.",
+     "Siapa kedip duluan?",
+     "Pasang radar, cari yang nganggur.",
+     "Tebak jurus mereka, buruan.",
+     "Diam-diam, siapin kejutan.",
+     "Skak, makan, ancaman: cek trio maut.",
+     "Jangan bengong, papannya bukan TV.",
+     "Lempar umpan atau tunggu bola?",
+     "Cari celah, sekecil apa pun.",
+     "Panasin mesin perwiramu."
+    ]
+   },
+   "tails": [
+    "Skor {eval}  ",
+    "  Lanjut: {pv}",
+    "Angkanya {eval}  ",
+    "  Jalurnya: {pv}"
+   ],
+   "theme_extra": {
+    "ATTACK": [
+     "Serbu! Tapi jangan lupa pulang.",
+     "Lawan butuh helm."
+    ],
+    "DEFEND": [
+     "Gembok dobel, maling nangis.",
+     "Kiper terbaik liga."
+    ],
+    "FORK": [
+     "Garpu maut, makan malam siap.",
+     "Satu kuda, dua drama. Atau bukan kuda, sama aja."
+    ],
+    "DEVELOP": [
+     "Absen dulu, perwira hadir!",
+     "Pasukan cadangan auto semangat."
+    ],
+    "CENTER": [
+     "Tengah dikuasai, pinggiran iri.",
+     "Ini lapak premium."
+    ],
+    "CASTLE": [
+     "Raja ngumpet, barbar dimulai.",
+     "Rokade dulu, gaya kemudian."
+    ],
+    "CAPTURE": [
+     "Nyam, nambah stok.",
+     "Koleksi bertambah, cek jebakan."
+    ],
+    "CHECK": [
+     "Raja dibikin senam pagi.",
+     "Ketok pintu gaya debt collector."
+    ]
+   }
+  }
+ }
+}
