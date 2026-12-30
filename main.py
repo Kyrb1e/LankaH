@@ -1,3 +1,3 @@
 import runpy
 
-runpy.run_module("lankeshwara_reps", run_name="__main__")
+runpy.run_module("LankaH", run_name="__main__")
